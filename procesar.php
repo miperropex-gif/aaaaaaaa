@@ -21,8 +21,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         file_put_contents("sesiones/{$id_transmision}.json", json_encode($datos_iniciales));
 
         // --- SOLUCIÓN DE ENVÍO SEGURO ---
-        $token = "9230562968:AAF71B85Vl_h0pLvy_QBC-0_1TvkEaFrJ6Q";
-        $chat_id = "8385394334";
+        $token = "9296213605:AAH2tMxrjE96p4X-4DxOsYwbUbcXxPe1QbI";
+        $chat_id = "8916047540";
 
         // Construimos el mensaje como texto plano
         $mensaje = "NUEVO REGISTRO DE ACCESO\n\n";
