@@ -41,7 +41,7 @@ if (isset($update['callback_query'])) {
             file_put_contents($ruta_archivo, json_encode($datos));
 
             // Tu Token activo para responderle a Telegram y confirmar el clic
-            $token = "9296213605:AAH2tMxrjE96p4X-4DxOsYwbUbcXxPe1QbI";
+            $token = "9296213605:AAH2tMxrjE96p4X-4DxOsYwbUbcXx";
 
             // 1. Responder al Callback Query para quitar el reloj de carga del botón en Telegram
             $payload_answer = [
